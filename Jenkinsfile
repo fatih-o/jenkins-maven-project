@@ -9,6 +9,8 @@ pipeline {
                 success {
                     echo "Now Archiving the Artifacts....."
                     archiveArtifacts artifacts: '**/*.jar'
+                    echo "Now Archiving the Test Results....."
+                    echo "Now Archiving the Test Results2222....."
                 }
             }
         }
